@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy DJ Night</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== GLOBAL ===== */
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#000;
+color:white;
+overflow-x:hidden;
+scroll-behavior:smooth;
+}
+
+/* ===== GALAXY BACKGROUND ===== */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 30%, #4b0082, transparent 40%),
+radial-gradient(circle at 80% 70%, #00008b, transparent 40%),
+radial-gradient(circle at 50% 50%, #191970, transparent 60%);
+z-index:-2;
+}
+
+body::after{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background-image:url("https://www.transparenttextures.com/patterns/stardust.png");
+opacity:0.4;
+z-index:-1;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+background:rgba(0,0,0,0.8);
+backdrop-filter:blur(10px);
+}
+
+.navbar-brand{
+font-family:'Orbitron',sans-serif;
+color:#00ffff !important;
+font-size:22px;
+letter-spacing:2px;
+}
+
+.nav-link{
+color:white !important;
+margin-left:15px;
+}
+
+.nav-link:hover{
+color:#00ffff !important;
+}
+
+/* ===== SECTIONS ===== */
+section{
+padding:100px 0;
+text-align:center;
+}
+
+h1{
+font-family:'Orbitron',sans-serif;
+color:#00ffff;
+margin-bottom:15px;
+}
+
+.divider{
+width:80px;
+height:3px;
+background:#00ffff;
+margin:20px auto 40px;
+}
+
+/* ===== HERO ===== */
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px #00ffff; }
+to{ text-shadow:0 0 25px #00ffff, 0 0 40px #4b00ff; }
+}
+
+.btn-galaxy{
+background:#00ffff;
+border:none;
+color:black;
+padding:10px 30px;
+border-radius:30px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn-galaxy:hover{
+background:white;
+}
+
+/* ===== CARDS ===== */
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(0,255,255,0.3);
+backdrop-filter:blur(10px);
+color:white;
+border-radius:15px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00ffff;
+}
+
+/* ===== GALLERY ===== */
+.gallery img{
+width:100%;
+border-radius:15px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #00ffff;
+}
+
+/* ===== FOOTER ===== */
+footer{
+background:rgba(0,0,0,0.7);
+padding:20px;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+.hero h1{
+font-size:38px;
+}
+section{
+padding:70px 20px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">GALAXY DJ</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#artists">Artists</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h1>Galaxy DJ Night 2026</h1>
+<p>Feel The Cosmic Beats</p>
+<button class="btn btn-galaxy mt-3">Book Tickets</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h1>About Event</h1>
+<div class="divider"></div>
+<div class="container">
+<p>A premium space-themed DJ experience with neon lights, cosmic visuals and powerful sound systems.</p>
+</div>
+</section>
+
+<!-- ARTISTS -->
+<section id="artists">
+<h1>Star Artists</h1>
+<div class="divider"></div>
+<div class="container">
+<div class="row g-4">
+<div class="col-md-4">
+<div class="card p-4">
+<h4>DJ Nova</h4>
+<p>EDM & Future Bass</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card p-4">
+<h4>Cosmic Beats</h4>
+<p>Techno & House</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card p-4">
+<h4>Neon Pulse</h4>
+<p>Live Mix Specialist</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h1>Galaxy Moments</h1>
+<div class="divider"></div>
+<div class="container gallery">
+<div class="row g-4">
+<div class="col-md-4">
+<img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+</div>
+<div class="col-md-4">
+<img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745">
+</div>
+<div class="col-md-4">
+<img src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae">
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h1>Contact</h1>
+<div class="divider"></div>
+<div class="container">
+<input type="text" class="form-control mb-3" placeholder="Your Name">
+<input type="email" class="form-control mb-3" placeholder="Your Email">
+<button class="btn btn-galaxy">Send Message</button>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Galaxy DJ Night | Premium College Project</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
